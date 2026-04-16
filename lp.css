@@ -13,7 +13,6 @@ body, html {
     background-color: #000; 
 }
 
-/* Scroll invisível */
 body::-webkit-scrollbar { display: none; }
 body { scrollbar-width: none; -ms-overflow-style: none; }
 
